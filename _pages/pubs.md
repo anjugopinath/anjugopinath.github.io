@@ -9,16 +9,21 @@ comments: false
 
  <div class="row justify-content-between">
 
- <div class="col-md-8 pr-5 mb-4">
-   <h5 style="margin-bottom: 0;">
-  In-Context Learning with Tabular Foundation Models for Methane Emission Classification
-</h5>
-  <div style="white-space: nowrap;">
-    <b>Anju Gopinath</b>, Prajay Vora, Stuart N Riddick, Nikhil Krishnaswamy, Pandarasamy Arjunan, Gerald P Duggan
-</div>
-   <br/>NeurIPS Workshop on Tackling Climate Change with Machine Learning, 2026
-   <br/>[<a href="https://openreview.net/pdf?id=vi5XW2xeYm">Paper</a>] [<a href="https://github.com/anjugopinath/methane-emissions-classification">Code</a>]
-    <br/>
+ <div class="col-md-12 mb-4">
+    <h5 style="margin-bottom: 0;">
+        In-Context Learning with Tabular Foundation Models for Methane Emission Classification
+    </h5>
+
+    <div style="white-space: nowrap; margin-bottom: 0;">
+        <b>Anju Gopinath</b>, Prajay Vora, Stuart N Riddick, Nikhil Krishnaswamy, Pandarasamy Arjunan, Gerald P Duggan
+    </div>
+
+    <div style="margin-top: 0;">
+        NeurIPS Workshop on Tackling Climate Change with Machine Learning, 2026
+    </div>
+
+    [<a href="https://openreview.net/pdf?id=vi5XW2xeYm">Paper</a>]
+    [<a href="https://github.com/anjugopinath/methane-emissions-classification">Code</a>]
 </div>
 
 <div class="col-md-8 pr-5 mb-4">
