@@ -9,6 +9,16 @@ comments: false
 
  <div class="row justify-content-between">
 
+ <div class="col-md-8 pr-5 mb-4">
+   <h5 style="margin-bottom: 0;">
+  In-Context Learning with Tabular Foundation Models for Methane Emission Classification
+</h5>
+   <b>Anju Gopinath</b>, Prajay Vora, Stuart N Riddick, Nikhil Krishnaswamy, Pandarasamy Arjunan, Gerald P Duggan
+   <br/>NeurIPS Workshop on Tackling Climate Change with Machine Learning, 2026
+   <br/>[<a href="https://openreview.net/pdf?id=vi5XW2xeYm">Paper</a>] [<a href="https://github.com/anjugopinath/methane-emissions-classification">Code</a>]
+    <br/>
+</div>
+
 <div class="col-md-8 pr-5 mb-4">
    <h5 style="margin-bottom: 0;">
   Why MLLMs Struggle to Determine Object Orientations
