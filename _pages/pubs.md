@@ -44,7 +44,7 @@ comments: false
         <img src="https://anjugopinath.github.io/images/GatherTown_VirtualPosterPresentation_NeurIPS-2026.png"
              alt="Virtual Poster Presentation at NeurIPS workshop on Tackling Climate Change with Machine Learning 2026"
              class="img-fluid"
-             style="max-width: 700px; width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;">
+             style="max-width: 400px; width: 100%; height: auto;">
     </div>
 </div>
  
