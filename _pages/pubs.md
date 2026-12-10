@@ -26,46 +26,15 @@ comments: false
     [<a href="https://arxiv.org/pdf/2612.12277">Paper - arXiv</a>]
     [<a href="https://openreview.net/pdf?id=vi5XW2xeYm">Paper - OpenReview</a>]
     [<a href="https://github.com/anjugopinath/methane-emissions-classification">Code</a>]
-</div>
-
-<div class="col-md-12 mb-4">
-    <h5 style="margin-bottom: 0;">
-        In-Context Learning with Tabular Foundation Models for Methane Emission Classification
-    </h5>
-
-    <div style="white-space: nowrap; margin-bottom: 0;">
-        <b>Anju Gopinath</b>, Prajay Vora, Stuart N Riddick, Nikhil Krishnaswamy, Pandarasamy Arjunan, Gerald P Duggan
-    </div>
-
-    <div style="margin-top: 0;">
-        NeurIPS Workshop on Tackling Climate Change with Machine Learning, 2026
-    </div>
-
-    [<a href="https://www.climatechange.ai/papers/neurips2026/84">Paper - NeurIPS Website</a>]
-    [<a href="https://arxiv.org/pdf/2612.12277">Paper - arXiv</a>]
-    [<a href="https://openreview.net/pdf?id=vi5XW2xeYm">Paper - OpenReview</a>]
-    [<a href="https://github.com/anjugopinath/methane-emissions-classification">Code</a>]
-
-    [<a href="#" id="cite-link" title="Double-click to copy BibTeX">Cite</a>]
-
-    <script>
-        const bibtex = `@inproceedings{gopinath2026incontext,
-    title={In-Context Learning with Tabular Foundation Models for Methane Emission Classification},
-    author={Gopinath, Anju and Vora, Prajay and Riddick, Stuart N. and Krishnaswamy, Nikhil and Arjunan, Pandarasamy and Duggan, Gerald P.},
-    booktitle={NeurIPS Workshop on Tackling Climate Change with Machine Learning},
-    year={2026}
-}`;
-
-        document.getElementById("cite-link").addEventListener("dblclick", function(event) {
-            event.preventDefault();
-            navigator.clipboard.writeText(bibtex).then(() => {
-                this.textContent = "Copied!";
-                setTimeout(() => {
-                    this.textContent = "Cite";
-                }, 2000);
-            });
-        });
-    </script>
+    <b>Cite:</b>
+    
+@inproceedings{gopinath2026incontext,
+  title={IN-CONTEXT LEARNING WITH TABULAR FOUNDATION MODELS FOR METHANE EMISSION CLASSIFICATION},
+  author={Gopinath, Anju and Vora, Prajay and Riddick, Stuart N. and Krishnaswamy, Nikhil and Arjunan, Pandarasamy and Duggan, Gerald P.},
+  booktitle={NeurIPS 2026 Workshop on Tackling Climate Change with Machine Learning},
+  url={https://www.climatechange.ai/papers/neurips2026/84},
+  year={2026}
+}
 </div>
 
 <div class="col-md-8 pr-5 mb-4">
