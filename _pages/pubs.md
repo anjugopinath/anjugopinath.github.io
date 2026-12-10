@@ -38,7 +38,8 @@ comments: false
 }
         </pre>
     </div>
-
+    
+The virtual poster presentation was a fun experience!
     <!-- Image -->
     <div style="margin-top: 12px;">
         <img src="https://anjugopinath.github.io/images/GatherTown_VirtualPosterPresentation_NeurIPS-2026.png"
