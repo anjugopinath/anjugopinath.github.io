@@ -8,8 +8,7 @@ comments: false
 
 
  <div class="row justify-content-between">
-
- <div class="col-md-12 mb-4">
+<div class="col-md-12 mb-4">
     <h5 style="margin-bottom: 0;">
         In-Context Learning with Tabular Foundation Models for Methane Emission Classification
     </h5>
@@ -26,9 +25,10 @@ comments: false
     [<a href="https://arxiv.org/pdf/2612.12277">Paper - arXiv</a>]
     [<a href="https://openreview.net/pdf?id=vi5XW2xeYm">Paper - OpenReview</a>]
     [<a href="https://github.com/anjugopinath/methane-emissions-classification">Code</a>]
+
     <div style="margin-top: 8px;">
-    <b>Cite:</b>
-    <pre style="font-size: 11px; margin-top: 4px; white-space: pre-wrap;">
+        <b>Cite:</b>
+        <pre style="font-size: 11px; margin-top: 4px; white-space: pre-wrap;">
 @inproceedings{gopinath2026incontext,
   title={IN-CONTEXT LEARNING WITH TABULAR FOUNDATION MODELS FOR METHANE EMISSION CLASSIFICATION},
   author={Gopinath, Anju and Vora, Prajay and Riddick, Stuart N. and Krishnaswamy, Nikhil and Arjunan, Pandarasamy and Duggan, Gerald P.},
@@ -36,10 +36,18 @@ comments: false
   url={https://www.climatechange.ai/papers/neurips2026/84},
   year={2026}
 }
-    </pre>
-</div>
-</div>
+        </pre>
+    </div>
 
+    <!-- Image -->
+    <div style="margin-top: 12px;">
+        <img src="https://anjugopinath.github.io/images/GatherTown_VirtualPosterPresentation_NeurIPS-2026.png"
+             alt="Virtual Poster Presentation at NeurIPS workshop on Tackling Climate Change with Machine Learning 2026"
+             class="img-fluid"
+             style="max-width: 700px; width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;">
+    </div>
+</div>
+ 
 <div class="col-md-8 pr-5 mb-4">
    <h5 style="margin-bottom: 0;">
   Why MLLMs Struggle to Determine Object Orientations
