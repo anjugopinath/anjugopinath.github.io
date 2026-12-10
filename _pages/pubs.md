@@ -26,6 +26,7 @@ comments: false
     [<a href="https://arxiv.org/pdf/2612.12277">Paper - arXiv</a>]
     [<a href="https://openreview.net/pdf?id=vi5XW2xeYm">Paper - OpenReview</a>]
     [<a href="https://github.com/anjugopinath/methane-emissions-classification">Code</a>]
+    <div>
     <b>Cite:</b>
     
 @inproceedings{gopinath2026incontext,
@@ -35,6 +36,7 @@ comments: false
   url={https://www.climatechange.ai/papers/neurips2026/84},
   year={2026}
 }
+</div>
 </div>
 
 <div class="col-md-8 pr-5 mb-4">
