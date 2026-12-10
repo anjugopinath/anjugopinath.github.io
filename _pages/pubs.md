@@ -26,9 +26,9 @@ comments: false
     [<a href="https://arxiv.org/pdf/2612.12277">Paper - arXiv</a>]
     [<a href="https://openreview.net/pdf?id=vi5XW2xeYm">Paper - OpenReview</a>]
     [<a href="https://github.com/anjugopinath/methane-emissions-classification">Code</a>]
-    <div>
+    <div style="margin-top: 8px;">
     <b>Cite:</b>
-    
+    <pre style="font-size: 11px; margin-top: 4px; white-space: pre-wrap;">
 @inproceedings{gopinath2026incontext,
   title={IN-CONTEXT LEARNING WITH TABULAR FOUNDATION MODELS FOR METHANE EMISSION CLASSIFICATION},
   author={Gopinath, Anju and Vora, Prajay and Riddick, Stuart N. and Krishnaswamy, Nikhil and Arjunan, Pandarasamy and Duggan, Gerald P.},
@@ -36,6 +36,7 @@ comments: false
   url={https://www.climatechange.ai/papers/neurips2026/84},
   year={2026}
 }
+    </pre>
 </div>
 </div>
 
