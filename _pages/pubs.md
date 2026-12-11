@@ -13,8 +13,8 @@ comments: false
         In-Context Learning with Tabular Foundation Models for Methane Emission Classification
     </h5>
 
-    <div style="white-space: nowrap; margin-bottom: 0;">
-        <b>Anju Gopinath</b>, Prajay Vora, Stuart N Riddick, Nikhil Krishnaswamy, Pandarasamy Arjunan, Gerald P Duggan
+    <div style="margin-bottom: 0;">
+    <b>Anju Gopinath</b>, Prajay Vora, Stuart N Riddick, Nikhil Krishnaswamy, Pandarasamy Arjunan, Gerald P Duggan
     </div>
 
     <div style="margin-top: 0;">
@@ -39,7 +39,7 @@ comments: false
         </pre>
     </div>
     
-The virtual poster presentation was a fun experience!
+ <b>The virtual poster presentation was a fun experience! </b>
     <!-- Image -->
     <div style="margin-top: 12px;">
         <img src="https://anjugopinath.github.io/images/GatherTown_VirtualPosterPresentation_NeurIPS-2026.png"
